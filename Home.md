@@ -1,5 +1,12 @@
 Welcome to the WDMyCloud-git-shell-commands wiki!
 
+# Known issues
+
+[#1](/emaV/WDMyCloud-git-shell-commands/issues/1): key-add error on some WD model
+
+
+# Documentation
+
 * [Hosting an admin-friendly git server with git-shell | Blog | Plan Zero](http://planzero.org/blog/2012/10/24/hosting_an_admin-friendly_git_server_with_git-shell)
 * [How To Use Your Network Drive as a Git Server | Making the Switch](https://cutecoder.org/software/git-server-network-drive/)
 * [WDMyCloud-Gen2/SDK.pdf at master · machsix/WDMyCloud-Gen2](https://github.com/machsix/WDMyCloud-Gen2/blob/master/SDK/SDK.pdf)
